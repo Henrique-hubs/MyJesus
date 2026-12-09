@@ -1,0 +1,200 @@
+@charset "UTF-8";
+
+body {
+    margin:0;
+    font-family: Tahoma, Arial, sans-serif;
+    font-size:13px;
+    background-color:#a8c3e5;
+    background-image: repeating-linear-gradient(45deg,#a8c3e5 0px,#a8c3e5 2px,#bfd5ed 2px,#bfd5ed 4px);
+}
+.site {
+    width:85%;
+    max-width:1000px;
+    margin:15px auto;
+    background:#e4efff;
+    border:1px solid #5978ae;
+    box-shadow:3px 3px 8px #718baa;
+}
+header {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:linear-gradient(white,#a3c5f5);
+    padding:10px;
+}
+.logo {
+    width:350px;
+    max-width:55%;
+    margin:10px;
+}
+.boasvindas {
+    text-align:center;
+    color:#193674;
+    margin-right:25px;
+}
+.boasvindas h3 {
+    font: bold 26px "Times New Roman";
+    margin-bottom:0;
+}
+nav {
+    background:linear-gradient(#648ce4,#3156c8,#192d69);
+    border-top:2px solid gold;
+    border-bottom:2px solid gold;
+}
+nav ul {
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    padding:0;
+    margin:0;
+    flex-wrap:wrap;
+}
+nav li {
+    padding:10px 25px;
+    border-right:1px solid #7698d9;
+}
+nav a {
+    color:#ffdf00;
+    font-weight:bold;
+    text-decoration:none;
+}
+nav li:hover {
+    background:#192d69;
+}
+nav a:hover {
+    color:white;
+    text-decoration:underline;
+}
+.aviso {
+    background:#fff3b0;
+    color:#806000;
+    padding:7px;
+    text-align:center;
+    border-bottom:1px solid #d4b947;
+}
+.conteudo {
+    display:flex;
+    gap:10px;
+    padding:10px;
+    align-items:flex-start;
+}
+.lateral {
+    width:190px;
+    flex-shrink:0;
+}
+.principal {
+    flex:1;
+    min-width:0;
+}
+.caixa {
+    background:#fffdf0;
+    border:1px solid #6486bd;
+    margin-bottom:10px;
+}
+.caixa h2 {
+    background:linear-gradient(#7198ef,#2448ad);
+    color:#ffdf00;
+    margin:0;
+    padding:7px;
+    font-size:15px;
+}
+.caixa h3 {
+    background:linear-gradient(#7198ef,#2448ad);
+    color:#ffdf00;
+    margin:0;
+    padding:7px;
+    font-size:13px;
+}
+.caixa p {
+    padding:0 12px;
+    line-height:1.65;
+    color:#243c69;
+}
+.lateral ul {
+    list-style:none;
+    padding:5px;
+    margin:0;
+}
+.lateral li {
+    padding:8px;
+    border-bottom:1px dotted #a3b9d8;
+}
+a {
+    color:#000099;
+}
+a:hover {
+    color:#cc6600;
+}
+h1 {
+    font-family:"Times New Roman",serif;
+    color:#3156c8;
+    text-align:center;
+    font-size:32px;
+    margin:10px 0 15px;
+}
+.selo {
+    background:#3156c8;
+    color:gold;
+    border:3px double gold;
+    text-align:center;
+    padding:15px;
+    font:bold 16px "Times New Roman";
+}
+footer {
+    background:linear-gradient(#3156c8,#192d69);
+    color:white;
+    text-align:center;
+    padding:15px;
+    border-top:3px solid gold;
+    font-size:11px;
+}
+@media(max-width:700px){
+    .site {
+    width:95%;
+}
+    header {
+    flex-direction:column;
+}
+    .logo {
+    max-width:90%;
+}
+    .boasvindas {
+    margin:0;
+}
+    nav li {
+    padding:10px;
+}
+    .conteudo {
+    flex-direction:column;
+}
+    .lateral,.principal {
+    width:100%;
+}
+}
+
+#contador {
+    background-color: #151515;
+    color: yellow;
+    font-family: "Courier New", monospace;
+    font-size: 23px;
+    text-align: center;
+    margin: 10px;
+    padding: 5px;
+    border: 3px inset gray;
+}
+.centro { text-align: center; }
+
+#relogio { font: bold 22px "Courier New", monospace; }
+
+#data { font-size: 12px; }
+
+.principal { animation: aparecer 0.5s ease; }
+
+@keyframes aparecer {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .principal { animation: none; }
+}
